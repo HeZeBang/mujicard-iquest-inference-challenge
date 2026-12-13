@@ -1,0 +1,11 @@
+IQuest-Q1 inference challenge starter
+
+The starter model algebra and checkpoint layout are adapted from OpenRT,
+Copyright 2026 iQuest Lab, Apache License 2.0.
+Reference commit: b3aa9ae5c82853b192085ffcb75ea628766506d0.
+This standalone implementation omits OpenRT's optimized kernels and engine.
+The recursive draft algebra follows IQuestLab/vllm-iquest-q1,
+Copyright contributors to the vLLM project, Apache License 2.0.
+Reference commit: 1f305c04f6d63b936e118e5aa4a9eb6b20e38a32,
+src/vllm_iquest_q1/mtp_recursive.py.
+Model weights and evaluation datasets are distributed separately under their own terms.

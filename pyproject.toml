@@ -1,0 +1,14 @@
+[project]
+name = "q1-h200"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+# Torch, Triton, CUTLASS DSL and Ninja are provided by NVIDIA PyTorch 26.11.
+dependencies = ["safetensors==0.6.2", "tokenizers==0.22.2", "numpy==2.5.5"]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[[tool.uv.index]]
+name = "public"
+url = "https://pypi.org/simple"
